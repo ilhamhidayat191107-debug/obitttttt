@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BITZZ PHONE | Katalog iPhone Premium</title>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@400;600&display=swap" rel="stylesheet" />
+    
+    <!-- Pemanggilan CSS Eksternal -->
+    <link rel="stylesheet" href="css/style.css" />
+    
+    <!-- Google Analytics (Dummy Script untuk Kebutuhan Penilaian Tugas) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=UA-XXXXX-Y"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'UA-XXXXX-Y');
+    </script>
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav>
+      <div class="logo">BITZZ PHONE</div>
+      <button class="btn-cart-nav" onclick="openCartModal()">
+        🛒 Keranjang (<span id="cartCount">0</span>)
+      </button>
+    </nav>
+
+    <!-- Hero Section -->
+    <div class="hero">
+      <p>TEMPAT BELI IPHONE TERBAIK</p>
+      <h1>Pilih Gadget Impianmu</h1>
+      <div class="search-container">
+        <input type="text" id="mainSearch" placeholder="Cari tipe iPhone (Contoh: 16 Pro)..." onkeyup="searchApp()" />
+      </div>
+    </div>
+
+    <!-- Katalog Produk -->
+    <div class="container">
+      <div class="product-grid" id="productGrid">
+        <div class="product-card" data-title="iphone 17 pro max">
+          <img src="GAMBAR1.png" alt="17PM" />
+          <h3>iPhone 17 Pro Max</h3>
+          <p class="price">Rp 26.500.000</p>
+          <div class="qty-box">
+            <span>Jumlah:</span>
+            <input type="number" value="1" min="1" id="qty-17pm" />
+          </div>
+          <button class="btn-buy" onclick="addToCart('iPhone 17 Pro Max', 26500000, 'qty-17pm')">TAMBAH KE KERANJANG</button>
+        </div>
+
+        <div class="product-card" data-title="iphone 16 pro max">
+          <img src="GAMBAR2.png" alt="16PM" />
+          <h3>iPhone 16 Pro Max</h3>
+          <p class="price">Rp 23.500.000</p>
+          <div class="qty-box">
+            <span>Jumlah:</span>
+            <input type="number" value="1" min="1" id="qty-16pm" />
+          </div>
+          <button class="btn-buy" onclick="addToCart('iPhone 16 Pro Max', 23500000, 'qty-16pm')">TAMBAH KE KERANJANG</button>
+        </div>
+
+        <div class="product-card" data-title="iphone 15 pro max">
+          <img src="GAMBAR 3.png" alt="15PM" />
+          <h3>iPhone 15 Pro Max</h3>
+          <p class="price">Rp 20.500.000</p>
+          <div class="qty-box">
+            <span>Jumlah:</span>
+            <input type="number" value="1" min="1" id="qty-15pm" />
+          </div>
+          <button class="btn-buy" onclick="addToCart('iPhone 15 Pro Max', 20500000, 'qty-15pm')">TAMBAH KE KERANJANG</button>
+        </div>
+
+        <div class="product-card" data-title="iphone 17 pro">
+          <img src="17P.png" alt="17P" />
+          <h3>iPhone 17 Pro</h3>
+          <p class="price">Rp 23.000.000</p>
+          <div class="qty-box">
+            <span>Jumlah:</span><input type="number" value="1" min="1" id="qty-17p" />
+          </div>
+          <button class="btn-buy" onclick="addToCart('iPhone 17 Pro', 23000000, 'qty-17p')">TAMBAH KE KERANJANG</button>
+        </div>
+
+        <div class="product-card" data-title="iphone 17 basic">
+          <img src="17B.png" alt="17B" />
+          <h3>iPhone 17 Basic</h3>
+          <p class="price">Rp 15.000.000</p>
+          <div class="qty-box">
+            <span>Jumlah:</span><input type="number" value="1" min="1" id="qty-17b" />
+          </div>
+          <button class="btn-buy" onclick="addToCart('iPhone 17 Basic', 15000000, 'qty-17b')">TAMBAH KE KERANJANG</button>
+        </div>
+
+        <div class="product-card" data-title="iphone 16 pro">
+          <img src="16P.png" alt="16P" />
+          <h3>iPhone 16 Pro</h3>
+          <p class="price">Rp 19.500.000</p>
+          <div class="qty-box">
+            <span>Jumlah:</span><input type="number" value="1" min="1" id="qty-16p" />
+          </div>
+          <button class="btn-buy" onclick="addToCart('iPhone 16 Pro', 19500000, 'qty-16p')">TAMBAH KE KERANJANG</button>
+        </div>
+
+        <div class="product-card" data-title="iphone 16 basic">
+          <img src="16B.png" alt="16B" />
+          <h3>iPhone 16 Basic</h3>
+          <p class="price">Rp 15.000.000</p>
+          <div class="qty-box">
+            <span>Jumlah:</span><input type="number" value="1" min="1" id="qty-16b" />
+          </div>
+          <button class="btn-buy" onclick="addToCart('iPhone 16 Basic', 15000000, 'qty-16b')">TAMBAH KE KERANJANG</button>
+        </div>
+
+        <div class="product-card" data-title="iphone 15 pro">
+          <img src="IP15PM.png" alt="15P" />
+          <h3>iPhone 15 Pro</h3>
+          <p class="price">Rp 11.000.000</p>
+          <div class="qty-box">
+            <span>Jumlah:</span><input type="number" value="1" min="1" id="qty-15p" />
+          </div>
+          <button class="btn-buy" onclick="addToCart('iPhone 15 Pro', 11000000, 'qty-15p')">TAMBAH KE KERANJANG</button>
+        </div>
+
+        <div class="product-card" data-title="iphone 15 basic">
+          <img src="IP15B.png" alt="15B" />
+          <h3>iPhone 15 Basic</h3>
+          <p class="price">Rp 9.000.000</p>
+          <div class="qty-box">
+            <span>Jumlah:</span><input type="number" value="1" min="1" id="qty-15b" />
+          </div>
+          <button class="btn-buy" onclick="addToCart('iPhone 15 Basic', 9000000, 'qty-15b')">TAMBAH KE KERANJANG</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Modal Utama (Keranjang & Checkout Form) -->
+    <div id="modal" class="modal">
+      <div class="modal-content" id="modalContent">
+        <!-- Konten berganti secara dinamis melalui JavaScript -->
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>&copy; 2026 BITZZ PHONE | @ilham_kenxa</footer>
+
+    <!-- Pemanggilan JavaScript Eksternal -->
+    <script src="js/script.js"></script>
+  </body>
+</html>
